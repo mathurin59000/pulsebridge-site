@@ -1,6 +1,6 @@
 # PulseBridge — Site public
 
-Vitrine et guide d'utilisation statiques du projet PulseBridge. Aucun code iOS/OBS, aucune capture personnelle et aucun secret n'est inclus dans ce dépôt public.
+Site produit et guide d'utilisation de PulseBridge destinés aux créateurs de contenu. Aucun code iOS/OBS, aucune capture personnelle et aucun secret n'est inclus dans ce dépôt public.
 
 ## Publication GitHub Pages
 1. Créer un dépôt **public** distinct du dépôt source privé.
@@ -8,7 +8,7 @@ Vitrine et guide d'utilisation statiques du projet PulseBridge. Aucun code iOS/O
 3. Dans Settings → Pages, choisir **Deploy from a branch**, `main`, `/ (root)`, puis Save.
 4. Attendre la publication et vérifier le lien affiché par GitHub Pages.
 
-Ce site est un espace de documentation / présentation du prototype, sans paiement ni liens d'achat. Pour un futur site de vente commerciale, choisir un hébergement adapté et vérifier les politiques GitHub Pages, les licences et mentions légales.
+Ce site présente PulseBridge et accompagne les utilisateurs, sans paiement ni liens d'achat. Pour un futur site de vente commerciale, choisir un hébergement adapté et vérifier les politiques GitHub Pages, les licences et mentions légales.
 
 ## Développement local
 ```bash
@@ -17,4 +17,4 @@ python3 -m http.server 8000
 Ouvrir http://localhost:8000. Aucun build, framework, font distante ni analytics requis. Toutes les URLs locales sont relatives pour fonctionner dans un site projet.
 
 ## État
-Un prototype source 0.3.0 ; ne pas présenter comme distribué ni validé sur appareil réel. Mettre à jour la documentation publique après chaque validation effective. L'illustration de la caméra est conceptuelle, pas une capture du produit final.
+Bêta privée iOS sur TestFlight et installateur macOS signé/notarisé testés en interne sur iPhone 17 Pro, Mac Apple Silicon, OBS 32.1.2. Ne pas annoncer de téléchargement public ni de compatibilité non validée. Smart Pairing reste en développement. Les pages publiques présentent les bénéfices, la prise en main et l'assistance; garder compilation, CI, spécifications et détails de développement dans le dépôt privé. Le visuel de démonstration utilise une photo générée et une représentation de l'interface actuelle, sans codes de session réels.
