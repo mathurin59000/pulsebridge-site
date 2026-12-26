@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="PulseBridge : projet d'application caméra iPhone et plugin USB pour OBS Studio sur macOS et Windows. Découvrez les réglages, guides et étapes de validation.">
+  <meta name="description" content="Transformez votre iPhone en caméra pour OBS Studio. Filmez vos streams, podcasts et vidéos en Full HD, via USB, et contrôlez votre image depuis votre téléphone.">
   <meta name="theme-color" content="#111614">
   <title>PulseBridge — Votre iPhone. Votre caméra OBS.</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -19,18 +19,18 @@
 <a class="skip" href="#main">Aller au contenu</a>
 <header class="nav"><div class="wrap nav-inner">
   <a class="brand" href="./" aria-label="PulseBridge, accueil"><img class="brand-logo" src="assets/brand/pulsebridge-horizontal-sombre.svg" alt="PulseBridge" width="188" height="48"></a>
-  <nav aria-label="Navigation principale" class="navlinks"><a href="#fonctions">Fonctions</a><a href="#demarrage">Démarrage</a><a href="guide.html">Documentation</a></nav>
-  <a class="nav-cta" href="guide.html#disponibilite">Version de développement <span aria-hidden="true">↗</span></a>
+  <nav aria-label="Navigation principale" class="navlinks"><a href="#fonctions">Fonctionnalités</a><a href="#demarrage">Prise en main</a><a href="guide.html">Guide</a></nav>
+  <a class="nav-cta" href="guide.html#disponibilite">Disponibilité <span aria-hidden="true">↗</span></a>
 </div></header>
 <main id="main">
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="status"><span class="dot"></span> PROJET EN DÉVELOPPEMENT · 0.3.0</div>
+      <div class="status"><span class="dot"></span> BÊTA PRIVÉE</div>
       <h1>Votre iPhone.<br>Votre <em>caméra OBS.</em></h1>
-      <p class="lead">Un projet de caméra de production native sur iOS, reliée à OBS Studio par USB. Maîtrisez votre image, sélectionnez vos objectifs et gardez le contrôle de vos réglages directement sur votre téléphone.</p>
+      <p class="lead">Utilisez la caméra que vous avez déjà pour vos streams, podcasts et vidéos. Connectez votre iPhone à OBS Studio par USB et gardez le contrôle du cadrage, de la lumière et du son directement depuis votre téléphone.</p>
       <div class="actions"><a class="btn primary" href="guide.html">Lire le guide <span aria-hidden="true">→</span></a><a class="btn secondary" href="#fonctions">Explorer les fonctions</a></div>
-      <div class="platform">iOS <span>·</span> macOS <span>·</span> Windows x64 <span>·</span> USB</div>
+      <div class="platform">iPhone <span>·</span> Mac <span>·</span> OBS Studio</div>
     </div>
     <div class="hero-device" role="img" aria-label="Aperçu de PulseBridge : une créatrice en streaming apparaît sur l’iPhone avec les commandes de caméra, et sans repères sur la source vidéo OBS.">
       <div class="ambient"></div>
@@ -58,35 +58,35 @@
 </section>
 <section class="spec-band" aria-label="Principales caractéristiques">
   <div class="wrap spec-grid">
-    <div><strong>1080p</strong><span>jusqu’à 60 i/s selon l’objectif</span></div>
-    <div><strong>1–40 Mb/s</strong><span>débit H.264 configurable</span></div>
-    <div><strong>USB</strong><span>liaison locale de données</span></div>
-    <div><strong>iPhone</strong><span>optique détectée dynamiquement</span></div>
+    <div><strong>Full HD</strong><span>image jusqu’à 1080p</span></div>
+    <div><strong>60 i/s</strong><span>mouvements fluides selon l’objectif</span></div>
+    <div><strong>USB</strong><span>connexion directe à votre Mac</span></div>
+    <div><strong>Image + son</strong><span>caméra et micro de votre iPhone</span></div>
   </div>
 </section>
 <section id="fonctions" class="section wrap">
-  <div class="section-heading"><h2>Une caméra pensée<br>pour la production.</h2><p>Les fonctions ci-dessous sont présentes dans les sources 0.3.0 ; leur comportement et la compatibilité réelle doivent encore être validés sur les appareils cibles.</p></div>
+  <div class="section-heading"><h2>Une caméra pensée<br>pour la production.</h2><p>En direct, pendant un podcast ou lors d’une démonstration, composez votre image directement depuis l’iPhone.</p></div>
   <div class="feature-grid">
-    <article class="feature"><div class="feature-icon"><span class="lens-icon"></span></div><h3>Vos objectifs, à la carte</h3><p>Grand-angle, ultra grand-angle, téléobjectif, caméra avant ou systèmes virtuels Dual et Triple : seuls les appareils exposés par iOS sont proposés. Changez d'objectif pendant une session, si le format le permet.</p><a href="guide.html#optiques">Choisir un objectif →</a></article>
-    <article class="feature"><div class="feature-icon"><span class="hist-icon"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div><h3>Monitoring vidéo</h3><p>Grille des tiers, histogramme, zébras hautes et basses lumières, focus peaking. Les repères restent sur l'écran de votre iPhone, pas dans l'image envoyée à OBS.</p><a href="guide.html#monitoring">Découvrir les aides →</a></article>
-    <article class="feature"><div class="feature-icon"><span class="sliders-icon"><i></i><i></i><i></i></span></div><h3>Réglages fins</h3><p>Zoom, exposition, ISO, durée d'obturation, focus et balance des blancs selon le matériel. Pilotez la torche si elle est disponible.</p><a href="guide.html#commandes">Régler la caméra →</a></article>
-    <article class="feature"><div class="feature-icon"><span class="audio-icon"><i></i><i></i><i></i><i></i><i></i></span></div><h3>Image et son</h3><p>Micro mono optionnel, indicateur de niveau, mute de transmission et stabilisation vidéo selon l'objectif et le format sélectionnés.</p><a href="guide.html#audio">Configurer le son →</a></article>
-    <article class="feature"><div class="feature-icon"><span class="orient-icon"></span></div><h3>Du portrait au paysage</h3><p>Suivez l'orientation de l'iPhone ou verrouillez-la. Le miroir caméra avant est configurable. Le changement de géométrie renouvelle l'encodage.</p><a href="guide.html#orientation">Choisir l'orientation →</a></article>
-    <article class="feature"><div class="feature-icon"><span class="awake-icon"></span></div><h3>Écran toujours éveillé</h3><p>Au premier plan, la veille automatique est désactivée, même en attente d'OBS ou après le retrait du câble. La veille iOS reprend en arrière-plan.</p><a href="guide.html#veille">Comprendre l'anti-veille →</a></article>
+    <article class="feature"><div class="feature-icon"><span class="lens-icon"></span></div><h3>Vos objectifs, à la carte</h3><p>Passez d’un plan large à un cadrage serré, ou filmez-vous avec la caméra avant. Les objectifs disponibles dépendent de votre iPhone.</p><a href="guide.html#optiques">Choisir un objectif →</a></article>
+    <article class="feature"><div class="feature-icon"><span class="hist-icon"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div><h3>Soignez votre cadrage</h3><p>La grille vous aide à composer l’image, l’histogramme et les zébras à surveiller la lumière, et le focus peaking à contrôler la netteté. Votre public ne voit pas ces repères.</p><a href="guide.html#monitoring">Découvrir les aides →</a></article>
+    <article class="feature"><div class="feature-icon"><span class="sliders-icon"><i></i><i></i><i></i></span></div><h3>Une image à votre goût</h3><p>Ajustez le zoom, l’exposition, la mise au point et la balance des blancs selon les capacités de votre caméra.</p><a href="guide.html#commandes">Régler la caméra →</a></article>
+    <article class="feature"><div class="feature-icon"><span class="audio-icon"><i></i><i></i><i></i><i></i><i></i></span></div><h3>Image et son</h3><p>Utilisez le microphone de votre iPhone ou gardez votre micro habituel dans OBS. Surveillez le niveau sonore et coupez le son transmis quand vous le souhaitez.</p><a href="guide.html#audio">Configurer le son →</a></article>
+    <article class="feature"><div class="feature-icon"><span class="orient-icon"></span></div><h3>Du portrait au paysage</h3><p>Adaptez votre cadrage aux vidéos verticales ou horizontales. Laissez l’image suivre votre téléphone ou verrouillez l’orientation souhaitée.</p><a href="guide.html#orientation">Choisir l'orientation →</a></article>
+    <article class="feature"><div class="feature-icon"><span class="awake-icon"></span></div><h3>Écran toujours éveillé</h3><p>Gardez votre aperçu à portée de main pendant vos sessions : l’écran reste éveillé tant que PulseBridge est au premier plan.</p><a href="guide.html#veille">Comprendre l'anti-veille →</a></article>
   </div>
 </section>
 <section id="demarrage" class="section setup"><div class="wrap">
-  <div class="section-heading"><h2>De l’iPhone à OBS,<br>en trois étapes.</h2><p>Le parcours prévu après compilation et installation d'un build compatible sur votre matériel.</p></div>
+  <div class="section-heading"><h2>De l’iPhone à OBS,<br>en trois étapes.</h2><p>Voici comment se déroule une session avec PulseBridge. L’application et le plugin sont pour le moment réservés aux essais internes.</p></div>
   <div class="steps">
-    <article><span class="step-number">01</span><h3>Préparer</h3><p>Installer PulseBridge sur l'iPhone depuis un build signé. Compiler le plugin pour la version et l'architecture d'OBS Studio utilisées.</p></article>
-    <article><span class="step-number">02</span><h3>Brancher</h3><p>Utiliser un câble USB de données. Déverrouiller l'iPhone, faire confiance à l'ordinateur, ouvrir PulseBridge et démarrer la capture.</p></article>
-    <article><span class="step-number">03</span><h3>Connecter OBS</h3><p>Ajouter la source PulseBridge iPhone USB dans OBS, sélectionner l'appareil et saisir le code de session affiché sur l'iPhone.</p></article>
+    <article><span class="step-number">01</span><h3>Installez</h3><p>Pour les testeurs invités : installez PulseBridge Camera via TestFlight et le plugin PulseBridge sur votre Mac compatible.</p></article>
+    <article><span class="step-number">02</span><h3>Branchez</h3><p>Reliez votre iPhone au Mac avec un câble USB de données. Déverrouillez-le, autorisez l’ordinateur si nécessaire et ouvrez PulseBridge.</p></article>
+    <article><span class="step-number">03</span><h3>Filmez</h3><p>Ajoutez la source PulseBridge dans OBS, sélectionnez votre iPhone et renseignez le code affiché dans l’application.</p></article>
   </div>
-  <div class="setup-action"><a class="btn primary" href="guide.html#installation">Consulter les instructions <span aria-hidden="true">→</span></a><span>Pas encore de téléchargement public ni d'installateur signé.</span></div>
+  <div class="setup-action"><a class="btn primary" href="guide.html#installation">Consulter les instructions <span aria-hidden="true">→</span></a><span>Pas encore de téléchargement public.</span></div>
 </div></section>
 <section class="section wrap">
   <div class="comparison-card">
-    <div><h2>Un profil pour chaque prise de vue.</h2><p>Commencez en 1080p30 puis ajustez la fluidité et le débit à votre setup. Les formats sont filtrés selon les capacités de la caméra sélectionnée.</p><a class="text-link" href="guide.html#capture">Tous les réglages capture →</a></div>
+    <div><h2>Un profil pour chaque prise de vue.</h2><p>Un podcast posé ou une démonstration en mouvement : choisissez la qualité adaptée à votre usage, selon les capacités de votre iPhone.</p><a class="text-link" href="guide.html#capture">Tous les réglages capture →</a></div>
     <div class="profile-list">
       <div><span><b>Économie</b><small>Moins de données</small></span><strong>720p30</strong></div>
       <div><span><b>Équilibré</b><small>Point de départ</small></span><strong>1080p30</strong></div>
@@ -97,13 +97,14 @@
 </section>
 <section class="section wrap faq">
   <div class="section-heading"><h2>Questions fréquentes.</h2><p>Ce qu'il faut savoir avant le premier essai.</p></div>
-  <details><summary>PulseBridge est-il disponible sur l’App Store ?</summary><p>Non. La version actuelle est un prototype source. Les builds natifs, signatures, tests USB physiques et la validation App Store restent à réaliser.</p></details>
-  <details><summary>Quels iPhone sont compatibles ?</summary><p>Le projet cible iOS 17 et ultérieur ; l'iPhone 17 Pro est prévu pour les premiers essais réels. La liste des caméras et des formats dépend des capacités exposées par iOS. Aucun modèle n'est certifié pour le moment.</p></details>
-  <details><summary>Puis-je verrouiller l'iPhone pendant une diffusion ?</summary><p>Non. PulseBridge empêche la veille automatique lorsqu'il reste au premier plan. Un verrouillage manuel ou passage en arrière-plan peut arrêter la capture. Surveillez aussi la température et l'alimentation.</p></details>
-  <details><summary>NDI, HEVC et contrôle à distance sont-ils disponibles ?</summary><p>Non dans 0.3.0. Le transport envisagé est USB, avec H.264 8 bits SDR. NDI, 4K, HEVC et télécommande web sont hors périmètre actuel.</p></details>
-  <details><summary>Le flux est-il envoyé sur Internet ?</summary><p>Le code prévu utilise un transport USB local, sans cloud ni compte. Le flux actuel n'est pas chiffré : utilisez uniquement un ordinateur de confiance. La sécurité de la version commerciale reste à auditer.</p></details>
+  <details><summary>PulseBridge est-il disponible sur l’App Store ?</summary><p>Pas encore. PulseBridge Camera est en bêta privée sur TestFlight. Le plugin Mac a été testé en interne. Les téléchargements publics ne sont pas ouverts.</p></details>
+  <details><summary>Quels iPhone sont compatibles ?</summary><p>PulseBridge a été testé en interne sur iPhone 17 Pro. L’application cible iOS 17 ou version ultérieure, mais tous les modèles et versions n’ont pas encore été vérifiés.</p></details>
+  <details><summary>Quel ordinateur puis-je utiliser ?</summary><p>La configuration testée en interne est un Mac Apple Silicon avec OBS Studio 32.1.2. Les autres versions d’OBS, les Mac Intel et Windows ne sont pas encore validés pour la distribution.</p></details>
+  <details><summary>Puis-je verrouiller l’iPhone pendant une diffusion ?</summary><p>Non. PulseBridge maintient l’écran éveillé lorsqu’il reste au premier plan. Un verrouillage manuel ou un passage en arrière-plan peut arrêter la capture.</p></details>
+  <details><summary>Puis-je utiliser PulseBridge sans câble ?</summary><p>Non. PulseBridge utilise actuellement un câble USB de données. Le Wi-Fi et la 4K ne sont pas disponibles.</p></details>
+  <details><summary>Le flux est-il envoyé sur Internet ?</summary><p>PulseBridge transmet l’image et le son à votre ordinateur par USB, sans compte ni service cloud intégré. Le flux USB n’est pas chiffré : utilisez un ordinateur de confiance. Si vous diffusez depuis OBS, c’est OBS qui envoie le stream à la plateforme choisie.</p></details>
 </section>
-<section class="closing"><div class="wrap closing-inner"><div><h2>Préparez votre première session.</h2><p>Le guide détaille l'installation, les choix optiques et les réglages de capture.</p></div><a class="btn primary" href="guide.html">Ouvrir la documentation →</a></div></section>
+<section class="closing"><div class="wrap closing-inner"><div><h2>Préparez votre première session.</h2><p>Le guide détaille l'installation, les choix optiques et les réglages de capture.</p></div><a class="btn primary" href="guide.html">Ouvrir le guide →</a></div></section>
 </main>
-<footer class="wrap footer"><a class="brand" href="./"><img class="brand-logo" src="assets/brand/pulsebridge-horizontal-sombre.svg" alt="PulseBridge" width="188" height="48"></a><p>Projet indépendant · Version 0.3.0 en développement<br>Non affilié à Apple ou au projet OBS Studio.</p><a href="guide.html#confidentialite">Confidentialité et limites</a></footer>
+<footer class="wrap footer"><a class="brand" href="./"><img class="brand-logo" src="assets/brand/pulsebridge-horizontal-sombre.svg" alt="PulseBridge" width="188" height="48"></a><p>Produit indépendant · Bêta privée<br>Non affilié à Apple ou au projet OBS Studio.</p><a href="guide.html#confidentialite">Confidentialité et limites</a></footer>
 </body></html>
