@@ -18,3 +18,9 @@ Ouvrir http://localhost:8000. Aucun build, framework, font distante ni analytics
 
 ## État
 Bêta privée iOS sur TestFlight et installateur macOS signé/notarisé testés en interne sur iPhone 17 Pro, Mac Apple Silicon, OBS 32.1.2. Ne pas annoncer de téléchargement public ni de compatibilité non validée. Smart Pairing reste en développement. Les pages publiques présentent les bénéfices, la prise en main et l'assistance; garder compilation, CI, spécifications et détails de développement dans le dépôt privé. Le visuel de démonstration utilise une photo générée et une représentation de l'interface actuelle, sans codes de session réels.
+
+
+## Langues du site / Website languages
+- English (default): `index.html`, `guide.html` at the site root.
+- Français : `fr/index.html`, `fr/guide.html`.
+- Both versions share `assets/`. Keep page-specific language links, anchors, metadata and user-facing instructions in sync when updating either language. No browser-language redirect; the URL determines the selected language. Some app labels are currently in French, which is not changed by the website translation.

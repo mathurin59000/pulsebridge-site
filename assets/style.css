@@ -27,3 +27,15 @@
 @media(max-width:420px){.phone{width:133px;border-radius:21px;padding:4px}.phone-view{height:auto;border-radius:15px}}
 
 .pb-mic,.pb-torch{position:relative}.pb-mic:before{content:"";position:absolute;top:21%;width:2.6cqw;height:4.7cqw;border:1px solid currentColor;border-radius:4cqw}.pb-mic:after{content:"";position:absolute;top:39%;width:4.6cqw;height:4cqw;border:1px solid currentColor;border-top:0;border-radius:0 0 4cqw 4cqw;box-shadow:0 1.1cqw 0 -0.5cqw currentColor}.pb-torch:before{content:"";width:3.3cqw;height:6.5cqw;background:currentColor;clip-path:polygon(0 0,100% 0,100% 23%,68% 43%,68% 100%,32% 100%,32% 43%,0 23%)}.pb-footer .pb-code{color:#45dfb9;font-family:var(--mono)}
+
+/* Explicit language selection: navigation works without JavaScript. */
+.nav-tools{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.language-switch{display:inline-flex;align-items:center;gap:2px;white-space:nowrap;background:#141e19;border:1px solid var(--line);border-radius:8px;padding:3px}
+.language-switch a{font-size:.72rem;font-weight:700;letter-spacing:.03em;line-height:1;padding:7px 8px;border-radius:5px;color:var(--muted)}
+.language-switch a[aria-current="true"]{background:var(--mint);color:#15231a}
+.language-switch a:focus-visible{outline-offset:3px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(min-width:881px) and (max-width:980px){.nav-inner{gap:12px}.navlinks{gap:12px}.nav-tools{gap:8px}}
+@media(max-width:880px){.nav-inner{height:auto;min-height:65px;padding:10px 0;gap:9px;flex-wrap:wrap}.navlinks{order:3;justify-content:space-between;width:100%;gap:8px;padding:5px 0;font-size:.8rem}.nav-cta{padding:7px 8px;font-size:.65rem}.nav-tools{gap:8px}.language-switch a{font-size:.67rem;padding:6px 7px}}
+@media(max-width:420px){.nav-tools{gap:5px}.language-switch a{padding:6px 5px}.nav-cta{padding:7px 6px}.nav-inner{column-gap:5px}.nav-inner .brand-logo{width:128px}}
+@media(max-width:350px){.nav-inner .brand-logo{width:115px}.nav-tools{gap:4px}.nav-cta{font-size:.6rem}}
